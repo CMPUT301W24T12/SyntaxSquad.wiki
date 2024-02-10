@@ -14,6 +14,6 @@
 ### Class: ImageUploader
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Allow organizers to upload event posters | Organizer  |
-| Enable attendees to upload profile pictures for personalization | Attendee  |
+| Allow organizers to upload event posters | Administrator |
+| Enable attendees to upload profile pictures for personalization | User |
 | Upload event poster to provide visual information to attendees |
