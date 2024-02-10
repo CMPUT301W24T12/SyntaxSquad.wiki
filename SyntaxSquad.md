@@ -15,7 +15,7 @@
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Manage user interaction within the app| FireBaseManager |
-| Distinguish between organizers and attendees| User |
+| Distinguish between organizers and attendees|
 | Allow attendees to upload profile pictures for a personalized experience|
 | Handle app roles and permissions|
 | Send notifications to all attendees through the app|
