@@ -1,8 +1,8 @@
 ### QRScanner
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Scan event-specific QR codes for check-ins | Attendee  |
-| Provide quick and seamless check-in functionality | Event |
+| Scan event-specific QR codes for check-ins | Firebase Manager  |
+| Provide quick and seamless check-in functionality | User |
 | Generate a unique QR code for attendee check-ins (US 01.01.01)  |
 | Allow reuse of existing QR codes for attendee check-ins (US 01.01.02)  |
 | Share generated QR code image to other apps (US 01.06.01)  |
