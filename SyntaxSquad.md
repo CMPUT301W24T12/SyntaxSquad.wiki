@@ -26,6 +26,15 @@
 | Enable attendees to use the app without logging in|
 | Provide the option for users to enable or disable geolocation tracking for event verification|
 
+### Class: Event
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Store event details |FirebaseManager |
+| Provide event-specific information for QR code generation and scanning |Event|
+| Collaborate with FirebaseManager for attendee management |
+| Collaborate with Organizer for event management functionalities |
+
+
 ### Class: Administrator
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
