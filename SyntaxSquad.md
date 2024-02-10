@@ -17,3 +17,19 @@
 | Allow organizers to upload event posters | Administrator |
 | Enable attendees to upload profile pictures for personalization | User |
 | Upload event poster to provide visual information to attendees | FireBaseManager |
+
+###  Class: User
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Manage user interaction within the app| FireBaseManager |
+| Distinguish between organizers and attendees| User |
+| Allow attendees to upload profile pictures for a personalized experience|
+| Handle app roles and permissions|
+| Send notifications to all attendees through the app|
+| Allow attendees to remove profile pictures if needed|
+| Allow attendees to update information on their profile|
+| Allow attendees to view event details and announcements within the app|
+| Automatically generate profile pictures from profile name if no image uploaded|
+| Enable attendees to use the app without logging in|
+| Provide the option for users to enable or disable geolocation tracking for event verification|
+
