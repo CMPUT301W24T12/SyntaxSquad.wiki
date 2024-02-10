@@ -11,13 +11,6 @@
 | Generate unique promotion QR codes linking to event description and poster (US 01.07.01)  |
 | Allow attendees to quickly check into events by scanning provided QR codes (US 02.01.01)  |
 
-### Class: ImageUploader
-| Responsibilities  | Collaborators |
-| ----------------- | ------------- |
-| Allow organizers to upload event posters | Administrator |
-| Enable attendees to upload profile pictures for personalization | User |
-| Upload event poster to provide visual information to attendees | Event |
-
 ###  Class: User
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
@@ -44,6 +37,12 @@ Responsibilities:
 | Browse profiles (US 04.05.01) |
 | Browse images (US 04.06.01) | |
 
+### Class: ImageUploader
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Allow organizers to upload event posters | Administrator |
+| Enable attendees to upload profile pictures for personalization | User |
+| Upload event poster to provide visual information to attendees | Event |
 
 ###GeolocationManager
 | Responsibilities  | Collaborators |
