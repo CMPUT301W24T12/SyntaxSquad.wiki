@@ -11,7 +11,7 @@
 | Generate unique promotion QR codes linking to event description and poster (US 01.07.01)  |
 | Allow attendees to quickly check into events by scanning provided QR codes (US 02.01.01)  |
 
-### Class: ImageUploader
+### ImageUploader
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Allow organizers to upload event posters | Administrator |
