@@ -33,3 +33,19 @@
 | Enable attendees to use the app without logging in|
 | Provide the option for users to enable or disable geolocation tracking for event verification|
 
+###GeolocationManager
+| Responsibilities  | Collaborators |
+| ----------------- | ----------------- |
+| Retrieve the current device location. | User |
+| Store and manage location data securely. | FirebaseManager |
+| Provide methods to enable or disable geolocation tracking. | LocationPermissionManager |
+| Provide notifications or alerts related to geolocation tracking. | 
+
+
+###LocationPermissionManager
+| Responsibilities  | Collaborators |
+| ----------------- | ----------------- |
+| Manage permissions related to accessing device location services. | GeolocationManager |
+| Request and handle user consent for accessing location data. |
+| Ensure compliance with platform-specific location permission requirements. |
+
