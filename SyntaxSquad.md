@@ -10,3 +10,10 @@
 | Share generated QR code image to other apps (US 01.06.01)  |
 | Generate unique promotion QR codes linking to event description and poster (US 01.07.01)  |
 | Allow attendees to quickly check into events by scanning provided QR codes (US 02.01.01)  |
+
+### Class: ImageUploader
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Allow organizers to upload event posters | Organizer  |
+| Enable attendees to upload profile pictures for personalization | Attendee  |
+| Upload event poster to provide visual information to attendees |
