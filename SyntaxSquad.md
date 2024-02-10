@@ -34,6 +34,15 @@
 | Collaborate with FirebaseManager for attendee management |
 | Collaborate with Organizer for event management functionalities |
 
+### Class: FirebaseManager
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Store event details | Administrator |
+| Manage attendee lists | Organizer |
+| Update real-time check-in status |
+| Integrate with Firebase services |
+| Provide lists and details |
+
 
 ### Class: Administrator
 | Responsibilities  | Collaborators |
