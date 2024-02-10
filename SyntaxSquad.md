@@ -61,7 +61,7 @@
 | Enable attendees to upload profile pictures for personalization | User |
 | Upload event poster to provide visual information to attendees | Event |
 
-### GeolocationManager
+### Class: GeolocationManager
 | Responsibilities  | Collaborators |
 | ----------------- | ----------------- |
 | Retrieve the current device location. | User |
@@ -70,14 +70,14 @@
 | Provide notifications or alerts related to geolocation tracking. | 
 
 
-### LocationPermissionManager
+### Class: LocationPermissionManager
 | Responsibilities  | Collaborators |
 | ----------------- | ----------------- |
 | Manage permissions related to accessing device location services. | GeolocationManager |
 | Request and handle user consent for accessing location data. |
 | Ensure compliance with platform-specific location permission requirements. |
 
-### MapView
+### Class: MapView
 
 | Responsibilities  | Collaborators |
 | ----------------- | ----------------- |
