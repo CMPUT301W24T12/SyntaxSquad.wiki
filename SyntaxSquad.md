@@ -29,7 +29,6 @@
 ### Class: Administrator
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-Responsibilities:
 | Remove events (US 04.01.01) | Event |
 | Remove profiles (US 04.02.01) | User |
 | Remove images (US 04.03.01) |
