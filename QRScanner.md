@@ -1,0 +1,10 @@
+### QRScanner
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Scan event-specific QR codes for check-ins | Attendee  |
+| Provide quick and seamless check-in functionality | Event |
+| Generate a unique QR code for attendee check-ins (US 01.01.01)  |
+| Allow reuse of existing QR codes for attendee check-ins (US 01.01.02)  |
+| Share generated QR code image to other apps (US 01.06.01)  |
+| Generate unique promotion QR codes linking to event description and poster (US 01.07.01)  |
+| Allow attendees to quickly check into events by scanning provided QR codes (US 02.01.01)  |
