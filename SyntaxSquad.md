@@ -1,6 +1,6 @@
 ### Welcome to the SyntaxSquad wiki!
 
-### QRScanner
+### Class: QRScanner
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Scan event-specific QR codes for check-ins | Firebase Manager  |
@@ -11,7 +11,7 @@
 | Generate unique promotion QR codes linking to event description and poster (US 01.07.01)  |
 | Allow attendees to quickly check into events by scanning provided QR codes (US 02.01.01)  |
 
-### ImageUploader
+### Class: ImageUploader
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Allow organizers to upload event posters | Administrator |
