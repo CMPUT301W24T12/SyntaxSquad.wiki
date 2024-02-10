@@ -33,6 +33,18 @@
 | Enable attendees to use the app without logging in|
 | Provide the option for users to enable or disable geolocation tracking for event verification|
 
+### Class: Administrator
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+Responsibilities:
+| Remove events (US 04.01.01) | Event |
+| Remove profiles (US 04.02.01) | User |
+| Remove images (US 04.03.01) |
+| Browse events (US 04.04.01) |
+| Browse profiles (US 04.05.01) |
+| Browse images (US 04.06.01) | |
+
+
 ###GeolocationManager
 | Responsibilities  | Collaborators |
 | ----------------- | ----------------- |
