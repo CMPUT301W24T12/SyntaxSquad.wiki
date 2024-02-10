@@ -16,4 +16,4 @@
 | ----------------- | ------------- |
 | Allow organizers to upload event posters | Administrator |
 | Enable attendees to upload profile pictures for personalization | User |
-| Upload event poster to provide visual information to attendees |
+| Upload event poster to provide visual information to attendees | FireBaseManager |
