@@ -68,3 +68,12 @@
 | Request and handle user consent for accessing location data. |
 | Ensure compliance with platform-specific location permission requirements. |
 
+###MapView
+
+| Responsibilities  | Collaborators |
+| ----------------- | ----------------- |
+| Display a visual representation of the user's current location and nearby events on a map interface.  | GeolocationManager  | 
+| Communicate with the GeolocationManager to retrieve location data for display. | FirebaseManager  | 
+| Allow users to interact with the map (e.g., zoom, pan) to explore nearby events. | Event | 
+
+
