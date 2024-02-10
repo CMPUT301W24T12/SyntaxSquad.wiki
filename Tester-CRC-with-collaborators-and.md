@@ -1,5 +1,5 @@
 
-| Responsibilities  | Colaborators |
+| Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| It doesnt matter that the brackets separating these are lining up with "Responsibilities" | Content Cell  |
+| It doesn't matter that the brackets separating these are lining up with "Responsibilities" | Content Cell  |
 | Content Cell  | Content Cell  |
