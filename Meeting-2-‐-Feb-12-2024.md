@@ -1,10 +1,10 @@
 ## Members attended
 - [x] Sean
-- [] Adeel
-- [] Ashlyn
-- [] Barjot
+- [x] Adeel
+- [x] Ashlyn
+- [x] Barjot
 - [x] Jimmy
-- [] Sepehr
+- [x] Sepehr
 
 ## What we accomplished:
 
