@@ -4,10 +4,10 @@ Page containing all the user stories planned to be added. They are sorted by hig
 
 |User Story code | User story description | Risk level | Story points|
 |----------| ---------- |----------| ----------|
-|US 01.01.01 | As an organizer, I want to create a new event and generate a unique QR code for attendee check-ins. | Risk-level | Story Points|
-|US 01.01.02 | As an organizer, I want the option to reuse an existing QR code for attendee check-ins. | Risk-level | Story Points|
-|US 01.02.01 | As an organizer, I want to view the list of attendees who have checked in to my event. | Risk-level | Story Points|
-|US 01.03.01 | As an organizer, I want to send notifications to all attendees through the app. | Risk-level | Story Points|
+|US 01.01.01 | As an organizer, I want to create a new event and generate a unique QR code for attendee check-ins. | High | 8|
+|US 01.01.02 | As an organizer, I want the option to reuse an existing QR code for attendee check-ins. | Medium | 8|
+|US 01.02.01 | As an organizer, I want to view the list of attendees who have checked in to my event. | Medium | 2|
+|US 01.03.01 | As an organizer, I want to send notifications to all attendees through the app. | Low | 2|
 |US 01.04.01 | As an organizer, I want to upload an event poster to provide visual information to attendees. | Risk-level | Story Points|
 |US 01.05.01 | As an organizer, I want to track real-time attendance and receive alerts for important milestones. | Risk-level | Story Points|
 |US 01.06.01 | As an organizer, I want to share a generator QR code image to other apps so I can email or update other documents with the QR code | Risk-level | Story Points|
