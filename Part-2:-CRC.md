@@ -7,6 +7,7 @@
 | Displays a button to edit ones profile profile picture | AttendeeStorageController|
 | Displays a button to edit ones profile profile contact information||
 | Displays the QR Scanner page in order to check into event ||
+| Displays Toggle for Geolocation in order to check into event ||
 
 ### AttendeeEditActivity
 | Responsibilities  | Collaborators |
@@ -34,6 +35,8 @@
 | Get and keeps the most values from AttendeeCList | AttendeeActivity|
 | Get the most current information of the Event image from AttendeeDB based on check in QR code| Attendee|
 | Get the most current information of the User Profile from AttendeeDB||
+| Get the most current information of the GeoLocation preference from AttendeeDB||
+| Get the most current information of the GeoLocation ||
 | Get the most current information of the Event description from AttendeeDB based on check in QR code||
 | Tell Attendee class to update its values||
 | Send a check in location about check in location made in AttendeeActivity||
