@@ -1,4 +1,3 @@
-### Welcome to the SyntaxSquad wiki!
 
 ### Class: QRScanner
 | Responsibilities  | Collaborators |
