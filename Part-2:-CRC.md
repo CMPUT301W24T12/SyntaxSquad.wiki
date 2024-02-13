@@ -48,6 +48,7 @@
 | ----------------- | ------------- |
 | Creates a new User with random Profile pic and empty contact information | AttendeeEditActivity|
 | Update values of a user in AttendeeCList and Profile pic | Attendee|
+| Update geolocation and geolocation preference |
 | Read values from Firebase database |
 
 ### AttendeeDBConnector
@@ -61,6 +62,7 @@
 | Keeps Attendee Contact Information (name, contact information, etc) | 
 | Keeps Attendee Profile picture| 
 | Keeps Geolocation of Attendee event check in | 
+| Keeps event id| 
 ------------------------------------------------------------------
 # Organizer
 ### OrganizerActivity
