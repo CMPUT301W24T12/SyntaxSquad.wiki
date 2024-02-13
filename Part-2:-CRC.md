@@ -63,6 +63,7 @@
 | Keeps Attendee Profile picture| 
 | Keeps Geolocation of Attendee event check in | 
 | Keeps event id| 
+| Keeps attendee id| 
 ------------------------------------------------------------------
 # Organizer
 ### OrganizerActivity
@@ -73,7 +74,7 @@
 | Display the profile image | Image |
 | Display the event and description| OrganizerStorageController |
 | Display a list of attendees | Attendees | 
-| Display a notification button that lets the organizer send information to Attendees |
+| Display a notification button that lets the organizer send information to Attendee |
 
 ### OrganizerEditActivity 
 | Responsibilities  | Collaborators |
