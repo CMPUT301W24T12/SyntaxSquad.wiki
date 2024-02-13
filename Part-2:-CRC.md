@@ -139,7 +139,7 @@
 ### Organizer
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- | 
-| Keep the location information| |
+| Keep the location information| Attendee |
 | Keep the user name| |
 | Keep the user portrait| |
 -----------------------------------------------------
