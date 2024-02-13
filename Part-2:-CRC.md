@@ -1,5 +1,5 @@
 # Attendee
-## AttendeeActivity
+### AttendeeActivity
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Displays the Event page image and description | AttendeeEditActivity|
@@ -8,7 +8,7 @@
 | Displays a button to edit ones profile profile contact information||
 | Displays the QR Scanner page in order to check into event ||
 
-## AttendeeEditActivity
+### AttendeeEditActivity
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Displays the profile image received from ProfileImage | AttendeeStorageController|
@@ -18,14 +18,14 @@
 | Validate any edits made to an profile values| 
 | Confirmed information is sent to AttendeeStorageController |
 
-## AttendeeStorageActivity
+### AttendeeStorageActivity
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Displays the Profile page image and description | AttendeeEditActivity|
 | Displays the Event page image and description | AttendeeActivity|
 | | Attendee|
 
-## AttendeeStorageController
+### AttendeeStorageController
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Store AttendeeCList which contains contact information of the user | AttendeeEditActivity|
@@ -38,41 +38,165 @@
 | Tell AttendeeDB about changes made in AttendeeActivity||
 | Tell AttendeeDB about changes made in AttendeeEditActivity||
 
-## AttendeeDB
+### AttendeeDB
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Creates a new User with random Profile pic and empty contact information | AttendeeEditActivity|
 | Update values of a user in AttendeeCList and Profile pic | Attendee|
 | Read values from Firebase database |
 
-## AttendeeDBConnector
+### AttendeeDBConnector
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Connects Firebase Firestore database | AttendeeDB|
 
-## Attendee
+### Attendee
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Keeps Attendee Contact Information (name, contact information, etc) | 
 | Keeps Attendee Profile picture| 
 | Keeps Geolocation of Attendee event check in | 
 ------------------------------------------------------------------
-# Class ImageMaker
+# Organizer
+### OrganizerActivity
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Display a button that lets the user edit the organizer information in OrganizerEditActivity| OrganizerEditActivity|
+| Display a button that lets the user edit the poster in OrganizerEditActivity | Organizer|
+| Display the profile image | Image |
+| Display the event and description| OrganizerStorageController |
+
+### OrganizerEditActivity 
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Display the profile image| Organizer|
+| Display the event and description| OrganizerStorageController|
+| Display a button to add a new event and generate a QR code for it| Image|
+| Display a button to modify the profile| OrganzierQRCodeMaker |
+| Pop up a confirm dialog to confirm if the user wants to send the change to the OrganizerStorageController| |
+| Display a button to send notifications to attendees | |
+
+### OrganizerDB
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Adds Organizer to DB | OrganizerStorageController|
+| Update/Edit Organizer in DB |OrganizerStorageController |
+| Read Organizer in DB|QRCodeMaker|
+| Delete a Organizer in DB |
+| Adds QR Code to DB | 
+| Update/Edit QR Code in DB | 
+| Read QR Code in DB|
+| Delete a QR Code in DB |
+
+### OrganizerStorageController
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Store a list of Organizers in DB | OrganizerAcitivity |
+| Get and keeps the most current values of every Organizer in Organizer List | OrganizerDB |
+| Remove Organizer from list |Organizer |
+| Gets most current location information for every Organizer from DB | 
+| Gets most current user name for every Organizer from DB |
+| Gets most current user portrait for every Organizer from DB |
+| Tell OrganizerDB about changes made in OrganizerActivity |
+| Tell OrganizerDB about changes made in OrganizerEditActivity |
+| Tell Organizer to update its values |
+
+### OrganizerDBConnector
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Connects to Firebase Firestore DB | OrganizerDB|
+
+### OrganizerMapView
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Display a map of all attendees’ GeoLocation| AttendeeStorageController|
+
+### OrganizerNotificationSender
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Display a button to send notification to all attendees in OrganizerEditActivity| AttendeeStorageController|
+
+### OrganizerQRCodeMaker
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Make a unique QR code for the event| |
+
+### Organizer
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- | 
+| Keep the location information| |
+| Keep the user name| |
+| Keep the user portrait| |
+-----------------------------------------------------
+# Administrator
+### AdministratorActivity  
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Display the list of events and the description | AdministratorEditActivity |
+| Allows to manage and remove profiles | AdministratorController |
+| Allows to manage and remove images| Image |
+| Allows to browse events | AdministratorDB |
+| Allows to browse profiles | |
+| Allows to browse images | |
+
+### AdministratorEditActivity  
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Allow editing or deletion of profile details | AdministratorEditActivity |
+| Allow editing or deletion of event details | AdministratorController |
+| Allow editing of images | Image |
+| Allow deletion of images | AdministratorDB |
+
+### AdministratorController  
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Manage navigation and the interactions within the app | Administrator |
+| Add/delete an event and updates AdministratorDB and AdministratorActivity to reflect the changes | AdministratorEditActivity |
+| Add/delete a profile and updates AdministratorDB and AdministratorActivity to reflect the changes | AdministratorActivity |
+| Add/delete an image and updates AdministratorDB and AdministratorActivity to reflect the changes | AdministratorDB |
+
+### AdministratorDB
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Adds the event to the Firebase Firestore database | AdministratorController |
+| Adds the profile to the Firebase Firestore database | AdministrationDBCollector|
+| Adds the image to the Firebase Firestore database | Administrator |
+| Edit/Delete the event in the Firebase Firestore database | |
+| Edit/Delete the profile in the Firebase Firestore database | |
+| Edit/Delete the image in the Firebase Firestore database | |
+| Get event data from the Firebase Firestore database | |
+| Get profile data from the Firebase Firestore database | |
+| Get image data from the Firebase Firestore database | |
+
+### AdministratorDBConnector
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Connects Firebase Firestore to the AdministratorDB | AdministratorDB|
+
+
+### Administrator
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Keeps the event data and the description | AdministratorController |
+| Keeps the profile picture of the user | AdministrationDBCollector |
+| Keeps the image data of the user | Administrator |
+
+-----------------------------------------------------------------
+# Image
+### ImageMaker
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 |Generate and modify images based on user specifications| ImageDB |
 | Enable the creation of custom images tailored to user requirements| |
 | Provide default image options based on input parameters| |
 
-## ImageEditor 
+### ImageEditor 
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Provides tools for image manipulation and enhancement | ImageDB |
 | Supports image deletion | |
 
-
-
-### Class ImageDB 
+### ImageDB 
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Remove images from the database | |
@@ -80,20 +204,16 @@
 |Stores images in database | |
 | Ensure data security | |
 
-
-
-
-### Class ImageDBConnector
+### ImageDBConnector
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Connects Firebase Firestore to ImageDB | ImageDB |
 
-
-
-Class Image
+### Image
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Stores information about the image |ImageMaker |
 | Allows access to facilities like creation, editing, and storing |ImageEditor |
 || ImageDB |
 || ImageDBConnector|
+------------------------------------------------------------------
