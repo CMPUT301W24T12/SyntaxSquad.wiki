@@ -62,7 +62,7 @@
 | Keeps Attendee Contact Information (name, contact information, etc) | 
 | Keeps Attendee Profile picture| 
 | Keeps Geolocation of Attendee event check in | 
-| Keeps event id| 
+| Keeps event ids| 
 | Keeps attendee id| 
 ------------------------------------------------------------------
 # Organizer
