@@ -166,7 +166,6 @@
 ### AdministratorController  
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Manage navigation and the interactions within the app | Administrator |
 | Add/delete an event and updates AdministratorDB and AdministratorActivity to reflect the changes | AdministratorEditActivity |
 | Add/delete a profile and updates AdministratorDB and AdministratorActivity to reflect the changes | AdministratorActivity |
 | Add/delete an image and updates AdministratorDB and AdministratorActivity to reflect the changes | AdministratorDB |
