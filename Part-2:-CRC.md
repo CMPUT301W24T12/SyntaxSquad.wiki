@@ -151,7 +151,7 @@
 | Allows to manage and remove profiles | AdministratorController |
 | Allows to manage and remove images| Image |
 | Allows to browse events | AdministratorDB |
-| Allows to browse profiles | |
+| Allows to browse profiles | Attendee |
 | Allows to browse images | |
 
 ### AdministratorEditActivity  
