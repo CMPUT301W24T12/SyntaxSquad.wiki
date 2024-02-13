@@ -152,15 +152,16 @@
 | Allows to manage and remove images| Image |
 | Allows to browse events | AdministratorDB |
 | Allows to browse profiles | Attendee |
-| Allows to browse images | |
+| Allows to browse images | Organizer |
 
 ### AdministratorEditActivity  
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Allow editing or deletion of profile details | AdministratorEditActivity |
+| Allow editing or deletion of profile details | AdministratorActivity |
 | Allow editing or deletion of event details | AdministratorController |
 | Allow editing of images | Image |
 | Allow deletion of images | AdministratorDB |
+
 
 ### AdministratorController  
 | Responsibilities  | Collaborators |
