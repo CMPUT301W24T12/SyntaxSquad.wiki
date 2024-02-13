@@ -19,6 +19,6 @@ Part 1:
 
 Part 2:
 * [Product Backlog - lists all user stories](https://github.com/orgs/CMPUT301W24T12/projects/1)
-* [Storyboard - diagram app layout](https://github.com/CMPUT301F22T02/well-fed/wiki/Part-2:-StoryBoard)
+* [Storyboard - diagram app layout]
 * [CRC Cards - CRC cards for user stories](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/SyntaxSquad)
 -----------------------------------------------
