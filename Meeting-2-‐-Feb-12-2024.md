@@ -1,5 +1,5 @@
 ## Members attended
-- [] Sean
+- [x] Sean
 - [] Adeel
 - [] Ashlyn
 - [] Barjot
