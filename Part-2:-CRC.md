@@ -56,4 +56,44 @@
 | Keeps Attendee Contact Information (name, contact information, etc) | 
 | Keeps Attendee Profile picture| 
 | Keeps Geolocation of Attendee event check in | 
+------------------------------------------------------------------
+# Class ImageMaker
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+|Generate and modify images based on user specifications| ImageDB |
+| Enable the creation of custom images tailored to user requirements| |
+| Provide default image options based on input parameters| |
 
+## ImageEditor 
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Provides tools for image manipulation and enhancement | ImageDB |
+| Supports image deletion | |
+
+
+
+### Class ImageDB 
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Remove images from the database | |
+| Retrieve images from the database | |
+|Stores images in database | |
+| Ensure data security | |
+
+
+
+
+### Class ImageDBConnector
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Connects Firebase Firestore to ImageDB | ImageDB |
+
+
+
+Class Image
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Stores information about the image |ImageMaker |
+| Allows access to facilities like creation, editing, and storing |ImageEditor |
+|| ImageDB |
+|| ImageDBConnector|
