@@ -45,7 +45,7 @@
 | Update values of a user in AttendeeCList and Profile pic | Attendee|
 | Read values from Firebase database |
 
-##AttendeeDBConnector
+## AttendeeDBConnector
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Connects Firebase Firestore database | AttendeeDB|
