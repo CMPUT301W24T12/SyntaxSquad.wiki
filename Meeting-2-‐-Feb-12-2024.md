@@ -3,7 +3,7 @@
 - [] Adeel
 - [] Ashlyn
 - [] Barjot
-- [] Jimmy
+- [x] Jimmy
 - [] Sepehr
 
 ## What we accomplished:
