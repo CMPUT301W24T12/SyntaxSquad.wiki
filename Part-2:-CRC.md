@@ -18,7 +18,7 @@
 | Validate any edits made to an profile values| 
 | Confirmed information is sent to AttendeeStorageController |
 
-##AttendeeStorageActivity
+## AttendeeStorageActivity
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Displays the Profile page image and description | AttendeeEditActivity|
