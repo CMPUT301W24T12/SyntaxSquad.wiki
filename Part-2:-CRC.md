@@ -72,6 +72,8 @@
 | Display a button that lets the user edit the poster in OrganizerEditActivity | Organizer|
 | Display the profile image | Image |
 | Display the event and description| OrganizerStorageController |
+| Display a list of attendees | Attendees | 
+| Display a notification button that lets the organizer send information to Attendees |
 
 ### OrganizerEditActivity 
 | Responsibilities  | Collaborators |
