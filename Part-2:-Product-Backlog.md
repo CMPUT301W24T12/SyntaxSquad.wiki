@@ -22,11 +22,11 @@ Page containing all the user stories planned to be added. They are sorted by hig
 |US 04.05.01 | As an administrator, I want to be able to browse profiles. | Low | 3 |
 |US 04.06.01 | As an administrator, I want to be able to browse images. | Low | 3 |
 |US 01.02.01 | As an organizer, I want to view the list of attendees who have checked in to my event. | Medium | 2 |
-|US 01.03.01 | As an organizer, I want to send notifications to all attendees through the app. | Low | 2 |
 |US 02.04.01 | As an attendee, I want to view event details and announcements within the app. | Medium | 2 |
+|US 04.01.01 | As an administrator, I want to be able to remove events. | Medium | 2 |
 |US 02.06.01 |  As an attendee, I do not want to login to the app. No username, no password. | Low | 2 |
 |US 03.02.01 |  As a user, I want the option to enable or disable geolocation tracking for event verification. | Low | 2 |
-|US 04.01.01 | As an administrator, I want to be able to remove events. | Medium | 2 |
+|US 01.03.01 | As an organizer, I want to send notifications to all attendees through the app. | Low | 2 |
 
 -------------------------------------------------------------------------------------------------------
 Where updated list that is correctly organized by story level and risk should go: 
