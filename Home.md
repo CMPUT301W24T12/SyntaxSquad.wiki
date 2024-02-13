@@ -4,6 +4,12 @@ We are creating a QR app that can be scanned at events to check in.
 | CCID| GitHub Username|
 | ----------------- | ------------- |
 | sdpiatt | Seanpiatt  |
+| barjot| Barjot Mundi|
+| zliulee| Jimmy|
+| sbehrooz| sepehrbehroozi |
+| abenoy | ashlynmaria|
+| adeel1 | akhan-1 |
+
 
 
 ----------------------------------------------------
