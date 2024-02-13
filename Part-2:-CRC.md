@@ -84,4 +84,12 @@
 | Communicate with the GeolocationManager to retrieve location data for display. | FirebaseManager  | 
 | Allow users to interact with the map (e.g., zoom, pan) to explore nearby events. | Event | 
 
+### Class: QRCodeMaker
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Generate a unique QR code for attendee check-ins | Organizer |
+| Share generated QR code image to other apps |
+| Generate unique promotion QR codes linking to event description and poster |
+
+
 
