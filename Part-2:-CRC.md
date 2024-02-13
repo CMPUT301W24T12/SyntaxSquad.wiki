@@ -97,6 +97,11 @@
 | Update/Edit Organizer in DB |OrganizerStorageController |
 | Read Organizer in DB|QRCodeMaker|
 | Delete a Organizer in DB |
+| Adds QR Code to DB | QRCodeMaker, OrganizerStorageController|
+| Update/Edit QR Code in DB | OrganizerStorageController |
+| Read QR Code in DB|
+| Delete a QR Code in DB |
+
 
 ### OrganizerStorageController
 | Responsibilities  | Collaborators |
