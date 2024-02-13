@@ -12,10 +12,11 @@
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Displays the profile image received from ProfileImage | AttendeeStorageController|
-| Displays user contact information received from AtenddeeCList | Attendee|
-| Allow editing or deletion of the contact information displayed| |
+| Displays user contact information received from AttendeeCList | Attendee|
+| Allow editing or deletion of the contact information displayed| Image |
 | Allow editing or deletion of the profile Picture displayed (and generates a random image upon deletion) | 
 | Validate any edits made to an profile values| 
+| Toggle Location on or off| 
 | Confirmed information is sent to AttendeeStorageController |
 
 ### AttendeeStorageActivity
@@ -23,7 +24,8 @@
 | ----------------- | ------------- |
 | Displays the Profile page image and description | AttendeeEditActivity|
 | Displays the Event page image and description | AttendeeActivity|
-| | Attendee|
+| Display toggle of Geo Location| Attendee|
+| | Image |
 
 ### AttendeeStorageController
 | Responsibilities  | Collaborators |
