@@ -1,4 +1,4 @@
-### Attendee
+# Attendee
 ## AttendeeActivity
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
