@@ -214,8 +214,8 @@
 ### ImageDB 
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Remove images from the database | |
-| Retrieve images from the database | |
+| Remove images from the database | ImageDBConnector|
+| Retrieve images from the database | Image |
 |Stores images in database | |
 | Ensure data security | |
 
