@@ -8,19 +8,19 @@ Page containing all the user stories planned to be added. They are sorted by hig
 |US 02.01.01 | As an attendee, I want to quickly check into an event by scanning the provided QR code. | High | 8 |
 |US 01.01.02 | As an organizer, I want the option to reuse an existing QR code for attendee check-ins. | Medium | 8 |
 |US 01.05.01 | As an organizer, I want to track real-time attendance and receive alerts for important milestones. | High | 5 |
-|US 02.02.01 | As an attendee, I want to upload a profile picture for a more personalized experience. | Low | 5 |
 |US 01.07.01 |As an organizer, I want to create a new event and generate a unique promotion QR code that links to the event description and event poster in the app. | Medium | 5 |
 |US 02.03.01 | As an attendee, I want to receive push notifications with important updates from the event organizers. | Medium | 5 |
+|US 02.02.01 | As an attendee, I want to upload a profile picture for a more personalized experience. | Low | 5 |
 |US 04.04.01 | As an administrator, I want to be able to browse events. | Low | 5 |
 |US 04.02.01 | As an administrator, I want to be able to remove profiles. | High | 3 |
 |US 04.03.01 | As an administrator, I want to be able to remove images. | Medium | 3 |
-|US 04.05.01 | As an administrator, I want to be able to browse profiles. | Low | 3 |
-|US 04.06.01 | As an administrator, I want to be able to browse images. | Low | 3 |
 |US 01.04.01 | As an organizer, I want to upload an event poster to provide visual information to attendees. | Medium | 3 |
 |US 01.06.01 | As an organizer, I want to share a generator QR code image to other apps so I can email or update other documents with the QR code | Medium | 3 |
-|US 02.02.02 | As an attendee, I want to remove profile pictures if need be. | Low | 3 |
 |US 02.02.03 | As an attendee, I want to update information such as name, homepage, and contact information on my profile. | Medium | 3 |
 |US 02.05.01 | As an attendee, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded an profile image yet. | Medium | 3 |
+|US 02.02.02 | As an attendee, I want to remove profile pictures if need be. | Low | 3 |
+|US 04.05.01 | As an administrator, I want to be able to browse profiles. | Low | 3 |
+|US 04.06.01 | As an administrator, I want to be able to browse images. | Low | 3 |
 |US 01.02.01 | As an organizer, I want to view the list of attendees who have checked in to my event. | Medium | 2 |
 |US 01.03.01 | As an organizer, I want to send notifications to all attendees through the app. | Low | 2 |
 |US 02.04.01 | As an attendee, I want to view event details and announcements within the app. | Medium | 2 |
