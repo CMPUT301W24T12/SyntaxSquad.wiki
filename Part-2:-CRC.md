@@ -2,7 +2,6 @@
 ## AttendeeActivity
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-Responsibilities:
 | Displays the Event page image and description | AttendeeEditActivity|
 | Displays the user which page they are on. Either Profile or event page. | Attendee|
 | Displays a button to edit ones profile profile picture | AttendeeStorageController|
@@ -12,7 +11,6 @@ Responsibilities:
 ## AttendeeEditActivity
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-Responsibilities:
 | Displays the profile image received from ProfileImage | AttendeeStorageController|
 | Displays user contact information received from AtenddeeCList | Attendee|
 | Allow editing or deletion of the contact information displayed| |
@@ -23,7 +21,6 @@ Responsibilities:
 ##AttendeeStorageActivity
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-Responsibilities:
 | Displays the Profile page image and description | AttendeeEditActivity|
 | Displays the Event page image and description | AttendeeActivity|
 | | Attendee|
@@ -31,7 +28,6 @@ Responsibilities:
 ## AttendeeStorageController
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-Responsibilities:
 | Store AttendeeCList which contains contact information of the user | AttendeeEditActivity|
 | Get and keeps the most values from AttendeeCList | AttendeeActivity|
 | Get the most current information of the Event image from AttendeeDB based on check in QR code| Attendee|
@@ -45,7 +41,6 @@ Responsibilities:
 ## AttendeeDB
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-Responsibilities:
 | Creates a new User with random Profile pic and empty contact information | AttendeeEditActivity|
 | Update values of a user in AttendeeCList and Profile pic | Attendee|
 | Read values from Firebase database |
@@ -53,13 +48,11 @@ Responsibilities:
 ##AttendeeDBConnector
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-Responsibilities:
 | Connects Firebase Firestore database | AttendeeDB|
 
 ## Attendee
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-Responsibilities:
 | Keeps Attendee Contact Information (name, contact information, etc) | 
 | Keeps Attendee Profile picture| 
 | Keeps Geolocation of Attendee event check in | 
