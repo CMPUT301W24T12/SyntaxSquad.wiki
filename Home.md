@@ -11,7 +11,7 @@ We are creating a QR app that can be scanned at events to check in.
 
 
 -------------------------------------------------
-Project Milestones
+### Project Milestones
 
 Part 1:
 * [team.txt](https://github.com/CMPUT301W24T12/SyntaxSquad/blob/main/doc/team.txt)
