@@ -95,13 +95,12 @@
 | ----------------- | ------------- |
 | Adds Organizer to DB | OrganizerStorageController|
 | Update/Edit Organizer in DB |OrganizerStorageController |
-| Read Organizer in DB|QRCodeMaker|
-| Delete a Organizer in DB |
+| Read Organizer in DB|OrganizerQRCodeMaker|
+| Delete a Organizer in DB | Attendee |
 | Adds QR Code to DB |
 | Update/Edit QR Code in DB |
 | Read QR Code in DB|
 | Delete a QR Code in DB |
-
 
 ### OrganizerStorageController
 | Responsibilities  | Collaborators |
@@ -134,7 +133,8 @@
 ### OrganizerQRCodeMaker
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Make a unique QR code for the event| |
+| Make a unique QR code for the event| OrganizerDB|
+|| Attendee|
 
 ### Organizer
 | Responsibilities  | Collaborators |
@@ -231,4 +231,3 @@
 | Allows access to facilities like creation, editing, and storing |ImageEditor |
 || ImageDB |
 || ImageDBConnector|
-------------------------------------------------------------------
