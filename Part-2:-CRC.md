@@ -1,5 +1,5 @@
 ### Attendee
-##AttendeeActivity
+## AttendeeActivity
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 Responsibilities:
@@ -9,7 +9,7 @@ Responsibilities:
 | Displays a button to edit ones profile profile contact information||
 | Displays the QR Scanner page in order to check into event ||
 
-##AttendeeEditActivity
+## AttendeeEditActivity
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 Responsibilities:
@@ -28,7 +28,7 @@ Responsibilities:
 | Displays the Event page image and description | AttendeeActivity|
 | | Attendee|
 
-##AttendeeStorageController
+## AttendeeStorageController
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 Responsibilities:
@@ -42,7 +42,7 @@ Responsibilities:
 | Tell AttendeeDB about changes made in AttendeeActivity||
 | Tell AttendeeDB about changes made in AttendeeEditActivity||
 
-##AttendeeDB
+## AttendeeDB
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 Responsibilities:
@@ -56,7 +56,7 @@ Responsibilities:
 Responsibilities:
 | Connects Firebase Firestore database | AttendeeDB|
 
-##Attendee
+## Attendee
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 Responsibilities:
