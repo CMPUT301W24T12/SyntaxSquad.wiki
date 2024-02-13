@@ -83,6 +83,7 @@
 | Display the event and description| OrganizerStorageController|
 | Display a button to add a new event and generate a QR code for it| Image|
 | Display a button to modify the profile| OrganzierQRCodeMaker |
+| Display a notification text field to modify|
 | Pop up a confirm dialog to confirm if the user wants to send the change to the OrganizerStorageController| |
 | Display a button to send notifications to attendees | |
 
