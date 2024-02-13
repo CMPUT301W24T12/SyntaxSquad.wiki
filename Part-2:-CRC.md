@@ -97,8 +97,8 @@
 | Update/Edit Organizer in DB |OrganizerStorageController |
 | Read Organizer in DB|QRCodeMaker|
 | Delete a Organizer in DB |
-| Adds QR Code to DB | QRCodeMaker, OrganizerStorageController|
-| Update/Edit QR Code in DB | OrganizerStorageController |
+| Adds QR Code to DB |
+| Update/Edit QR Code in DB |
 | Read QR Code in DB|
 | Delete a QR Code in DB |
 
