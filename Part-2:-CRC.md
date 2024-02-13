@@ -76,6 +76,7 @@
 | Display a notification button that lets the organizer send information to Attendee | Image |
 | Display a poster |
 | Display a button to copy an existing event (with QR code information) |
+| Display a the map of check in with a certain event |
 
 
 ### OrganizerEditActivity 
