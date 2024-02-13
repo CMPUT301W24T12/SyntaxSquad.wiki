@@ -75,6 +75,8 @@
 | Display a list of attendees | Attendee | 
 | Display a notification button that lets the organizer send information to Attendee | Image |
 | Display a poster |
+| Display a button to copy an existing event (with QR code information) |
+
 
 ### OrganizerEditActivity 
 | Responsibilities  | Collaborators |
