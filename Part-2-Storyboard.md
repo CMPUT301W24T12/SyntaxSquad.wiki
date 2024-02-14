@@ -14,8 +14,8 @@ A link to our storyboard UI can be found [here.](https://www.figma.com/file/FwPF
 # Organizer
 
 
-![Section 2](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/abd90a95-9f25-438b-ae7d-cc5adf0ee314)
-
+[![Section 2](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/abd90a95-9f25-438b-ae7d-cc5adf0ee314)
+](https://www.simpleimageresizer.com/_uploads/photos/7b5640e4/Section_2_60.png)
 ![Section 12](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/6cd65e07-5002-4c1e-a52e-0717de84c38c)
 
 ![Section 6](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/df561024-7d61-4aac-81d1-d662a2334013)
