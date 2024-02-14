@@ -1,0 +1,1 @@
+![image](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/80165ec9-3e9e-42b3-a458-ae88ce3fe2d2)
