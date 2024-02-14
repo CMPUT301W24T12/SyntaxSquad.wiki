@@ -14,7 +14,7 @@
 
 ![Screenshot 2024-02-14 002939](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/a89bd176-5559-4db3-9c37-2475ae153277)
 
-![Section 14](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/f0c03884-87c2-4cfa-a0d9-16f9ab8f0483)
+![Section 14_ Done](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/290c2a3d-aec0-4f5a-9c1b-e1e932bc105a)
 ![Section 9](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/7d902594-de59-419a-b7a5-513ff170b359)
 ![Section 17 (2)](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/ee2eb894-a5d6-48dc-add5-ff69c88f59f4)
 ***
