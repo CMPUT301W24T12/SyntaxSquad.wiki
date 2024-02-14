@@ -6,9 +6,10 @@
 
 ***
 # Organizer
-<img width="170" alt="1" src="https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/3002c632-0fa7-4cb5-8e16-b7c91255fb06">
+<img width="170" alt="1" src="https://github.com/CMPUT301W24T12/SyntaxSquad
+![Section 2](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/e53acfb8-b114-4bab-ad7f-f3f37f1125a6)
+/assets/98987577/3002c632-0fa7-4cb5-8e16-b7c91255fb06">
 
-![Screenshot 2024-02-14 003143](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/8948c152-295b-4338-b3c1-a59ae837a79f)
 
 ![Screenshot 2024-02-14 002939](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/a89bd176-5559-4db3-9c37-2475ae153277)
 
