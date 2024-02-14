@@ -13,11 +13,10 @@ A link to our storyboard UI can be found [here.](https://www.figma.com/file/FwPF
 ***
 # Organizer
 ![Section_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/aed863d8-417e-4bfd-ae80-275f599c69f7)
+![Section_12_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/c8e21ad5-aa61-4e00-b11f-67ea34486850)
+![Section_6_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/e0d76712-96f8-4a3d-afcb-bd8a39cfa569)
+![Section_11_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/d81d2fa2-f44e-4314-a818-772bcb56c651)
 
-
-![Section 12](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/6cd65e07-5002-4c1e-a52e-0717de84c38c)
-
-![Section 6](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/df561024-7d61-4aac-81d1-d662a2334013)
 
 ![Screenshot 2024-02-14 002939](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/a89bd176-5559-4db3-9c37-2475ae153277)
 
