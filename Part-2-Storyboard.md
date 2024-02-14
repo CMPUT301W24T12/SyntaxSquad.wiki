@@ -8,6 +8,7 @@
 # Organizer
 
 
+![Screenshot 2024-02-14 002939](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/a89bd176-5559-4db3-9c37-2475ae153277)
 
 
 ***
