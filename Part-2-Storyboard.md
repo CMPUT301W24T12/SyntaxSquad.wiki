@@ -19,7 +19,10 @@ A link to our storyboard UI can be found [here.](https://www.figma.com/file/FwPF
 
 
 ![Screenshot 2024-02-14 002939](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/a89bd176-5559-4db3-9c37-2475ae153277)
-
+![Section_6_1_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/251b139b-7aac-4c9f-b781-1684adf89485)
+![Section_11_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/9ebe77f3-124e-450f-87bc-aefc80ad436a)
+![Section_15_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/f072f98e-3a5a-43e7-bd19-ed3cd6aec4d3)
+![Section_26_1_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/75654a02-d57a-4104-8974-8d35733c97d1)
 ![Section_17_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/13a8d6b8-d71c-4822-8224-f34ea42461c0)
 ![Section_14__Done_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/782a1819-1492-4475-8e29-562663c60850)
 ![Section_9_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/4b618d25-dc29-49cb-be26-bca20351bb7f)
