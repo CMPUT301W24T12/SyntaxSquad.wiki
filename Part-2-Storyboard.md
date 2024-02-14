@@ -18,7 +18,8 @@
 ![Section 9](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/743b5fb2-e5d5-4e85-bbf2-1a4945bf573a)
 
 ***
-#Administrator
+### Administrator
+![Section 7](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/139416025/18e0d293-f2dc-4aa0-949a-fb79f4db2b17)
 
 
 
