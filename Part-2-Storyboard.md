@@ -1,4 +1,7 @@
 A link to our storyboard UI can be found [here.](https://www.figma.com/file/FwPFB5PampIsPEnc3brZXn/EventEase?type=design&node-id=5%3A3349&mode=dev&t=jsfz2wHzhrR5mLJu-1)
+
+***
+
 # Attendee
 ![Section_1_6_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/eb6171be-8f46-4546-80f3-c35035b2f7b4)
 ![Section_3_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/300013b3-5e9c-4b83-ad6e-0b226106460b)
