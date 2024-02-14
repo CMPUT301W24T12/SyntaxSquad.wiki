@@ -20,8 +20,8 @@
 ***
 ### Administrator
 ![capture_1_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/782c13df-0fb7-45ca-ac15-1c143b56f0b2)
-![capture_1_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/782c13df-0fb7-45ca-ac15-1c143b56f0b2)
-![capture_1_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/782c13df-0fb7-45ca-ac15-1c143b56f0b2)
+![Section_2_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/9c104977-ef8a-472c-9e24-24aaf046a8d8)
+
 
 
 
