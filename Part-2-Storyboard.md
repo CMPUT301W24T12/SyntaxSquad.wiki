@@ -1,5 +1,12 @@
 ### Attendee
 ![image](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/345c34c7-c7cd-42f4-80ea-ae1f1119917c)
+![Section 1 (6)](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/45045642-214f-4428-b9cc-07712daa07e3)
+![Section 4 (1)](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/6440706b-ddcf-4b78-963e-ef5f6b1675c6)
+![Section 10](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/074900fc-3927-4f34-a4b0-c7ab00a39226)
+![Section 16](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/46ed9936-392e-4052-8cbb-d17c02695f76)
+![Section 3](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/511f3bde-c1c6-4fef-ad19-bf515357a6f0)
+![Section 13](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/25fb8349-05bb-4c32-a2a3-eefd83601d6e)
+![Section 20](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/73cf3fbb-8f86-49ba-bfd9-b40c428d57b0)
 
 
 
