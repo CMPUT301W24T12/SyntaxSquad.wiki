@@ -7,6 +7,7 @@
 ***
 # Organizer
 <img width="170" alt="1" src="https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/3002c632-0fa7-4cb5-8e16-b7c91255fb06">
+<img width="187" alt="2" src="https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/f2e5b26b-d590-461c-9dfe-8c5d955a3025">
 
 ![Screenshot 2024-02-14 003143](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/8948c152-295b-4338-b3c1-a59ae837a79f)
 
