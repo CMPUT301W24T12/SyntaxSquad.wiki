@@ -30,13 +30,12 @@ A link to our storyboard UI can be found [here.](https://www.figma.com/file/FwPF
 
 ***
 # Administrator
-![capture_1_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/0ecf2953-006e-493c-ac2d-5303add3f48f)
+![capture_1_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/a857ef22-131e-4b4a-a65a-64bdaa052c68)
 ![Section_2_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/1cacea8a-21ba-4ebc-a69d-ee22c2a5477e)
 ![capture_3_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/7fb1ac97-899e-4c11-b604-53919f7b9e01)
 ![capture_4_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/076f892d-eefe-4525-9ffc-56ab5cbb6f57)
 ![capture_5_1_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/79b048d4-8475-4318-8bad-9aad3d8b8743)
-![Section_6_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/f7bd2efa-e8d8-4c97-b006-c2957d6be29e)
-
+![Section_6_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/59588375-78ed-4548-b92d-4c9838fc76c2)
 
 
 
