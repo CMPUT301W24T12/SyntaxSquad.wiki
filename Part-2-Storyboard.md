@@ -1,4 +1,4 @@
-### Attendee
+# Attendee
 ![Section_1_6_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/eb6171be-8f46-4546-80f3-c35035b2f7b4)
 ![Section_3_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/300013b3-5e9c-4b83-ad6e-0b226106460b)
 ![Section_4_1_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/214da5a6-815d-4c42-838c-72937b8b48c5)
@@ -27,7 +27,7 @@
 ![Section_23_Done_1_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/8dfa327f-dafb-4cfc-94f8-82dac048c025)
 
 ***
-### Administrator
+# Administrator
 ![capture_1_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/782c13df-0fb7-45ca-ac15-1c143b56f0b2)
 ![Section_2_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/9c104977-ef8a-472c-9e24-24aaf046a8d8)
 
