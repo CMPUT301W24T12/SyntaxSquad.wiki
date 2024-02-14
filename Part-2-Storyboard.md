@@ -21,6 +21,7 @@
 ### Administrator
 ![capture_1_75](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/11e2f465-f160-4276-87b4-357918312868)
 ![Section_2_75](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/9f43d72d-4944-41c3-8749-1ad39bc22edb)
+![Section_2_75](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/48120523-e9cb-400f-88a6-dd03bbcd5baa)
 
 
 
