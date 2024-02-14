@@ -14,9 +14,11 @@
 
 ![Screenshot 2024-02-14 002939](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/a89bd176-5559-4db3-9c37-2475ae153277)
 
-![Section 14_ Done](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/290c2a3d-aec0-4f5a-9c1b-e1e932bc105a)
-![Section 9](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/7d902594-de59-419a-b7a5-513ff170b359)
-![Section 17 (2)](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/ee2eb894-a5d6-48dc-add5-ff69c88f59f4)
+![Section_23_Done_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/363b3ac4-a0b4-48b1-a2d2-4b89dff5c8dd)
+![Section_17_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/13a8d6b8-d71c-4822-8224-f34ea42461c0)
+![Section_14__Done_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/782a1819-1492-4475-8e29-562663c60850)
+![Section_9_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/4b618d25-dc29-49cb-be26-bca20351bb7f)
+
 ***
 ### Administrator
 ![capture_1_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/782c13df-0fb7-45ca-ac15-1c143b56f0b2)
