@@ -14,7 +14,7 @@
 
 
 ***
-###Administrator
+#Administrator
 
 ![Capture](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/72531921-3cdf-4c0c-a86c-ff2ed0a83efa)
 ![Capture 2](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/6722c05d-fb4d-4422-a1ab-55dedb1fad54)
