@@ -35,8 +35,7 @@ A link to our storyboard UI can be found [here.](https://www.figma.com/file/FwPF
 ![capture_3_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/7fb1ac97-899e-4c11-b604-53919f7b9e01)
 ![capture_4_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/076f892d-eefe-4525-9ffc-56ab5cbb6f57)
 ![capture_5_1_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/79b048d4-8475-4318-8bad-9aad3d8b8743)
-![Section_6_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/59588375-78ed-4548-b92d-4c9838fc76c2)
-
+![Section_6_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/d858c27c-1d92-434f-a2c7-af75fb47bac8)
 
 
 
