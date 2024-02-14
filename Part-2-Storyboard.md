@@ -25,5 +25,4 @@
 
 ***
 ![EventEase](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/1bb9c765-fda8-4f9b-a262-68e345fb1dd4)
-![Section 7](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/139416025/76acc5a6-6d27-4185-b329-35bf9f4bec5b)
 
