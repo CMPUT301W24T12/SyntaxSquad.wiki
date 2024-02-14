@@ -10,6 +10,8 @@
 
 ![Section 2](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/abd90a95-9f25-438b-ae7d-cc5adf0ee314)
 
+![Section 12](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/6cd65e07-5002-4c1e-a52e-0717de84c38c)
+
 ![Section 6](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/6551f8e7-11cd-483d-9ce7-6d99ffc7bb60)
 
 ![Screenshot 2024-02-14 002939](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/a89bd176-5559-4db3-9c37-2475ae153277)
