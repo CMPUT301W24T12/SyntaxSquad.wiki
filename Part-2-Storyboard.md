@@ -13,6 +13,9 @@
 ![Screenshot 2024-02-14 002939](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/a89bd176-5559-4db3-9c37-2475ae153277)
 
 
+<img width="180" alt="5" src="https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/49efa7a2-46f6-4d28-b95b-ba0138f0b849">
+<img width="215" alt="4" src="https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/4affac92-48ed-4f15-929a-093981199529">
+<img width="124" alt="3" src="https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/35be57de-634a-4cc1-b04c-d3f6cc8bb22e">
 ***
 #Administrator
 
