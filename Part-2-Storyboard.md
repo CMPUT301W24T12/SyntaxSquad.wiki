@@ -7,7 +7,8 @@
 ***
 # Organizer
 <img width="170" alt="1" src="https://github.com/CMPUT
-![Section 2](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/2ca9d70a-22c3-4b4b-ad28-ca313917d561)
+
+![Section 2](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/abd90a95-9f25-438b-ae7d-cc5adf0ee314)
 
 ![Section 6](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/6551f8e7-11cd-483d-9ce7-6d99ffc7bb60)
 
