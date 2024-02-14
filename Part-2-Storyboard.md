@@ -1,1 +1,1 @@
-Here is where pictures of our storyboard will go. and [link](https://www.figma.com/file/FwPFB5PampIsPEnc3brZXn/Untitled?type=design&node-id=6-3&mode=design&t=6MoyAn4X62ayJmox-0).
+![image](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/1314a597-1327-4163-8fe2-d4a5b7e218a8)
