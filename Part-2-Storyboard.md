@@ -20,6 +20,7 @@ A link to our storyboard UI can be found [here.](https://www.figma.com/file/FwPF
 ![Section_2_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/1cacea8a-21ba-4ebc-a69d-ee22c2a5477e)
 ![Section_6_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/e0d76712-96f8-4a3d-afcb-bd8a39cfa569)
 ![Section_11_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/d81d2fa2-f44e-4314-a818-772bcb56c651)
+![Section_11_1_60_d](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/9ecc8c67-f6c4-49d4-9c8f-8d254fb9530a)
 ![Section_15_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/f072f98e-3a5a-43e7-bd19-ed3cd6aec4d3)
 ![Section_26_1_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/75654a02-d57a-4104-8974-8d35733c97d1)
 ![Section_17_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/13a8d6b8-d71c-4822-8224-f34ea42461c0)
@@ -27,6 +28,7 @@ A link to our storyboard UI can be found [here.](https://www.figma.com/file/FwPF
 ![Section_9_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/4b618d25-dc29-49cb-be26-bca20351bb7f)
 ![Section_23_Done_1_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/8dfa327f-dafb-4cfc-94f8-82dac048c025)
 ![Section_25__Done_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/98987577/af75e6fb-556f-4efc-b8af-bd34aebb3e3a)
+![Section_25__Done_60_d](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/29142bed-fdb9-415f-93e5-5f288784aeda)
 
 ***
 # Administrator
