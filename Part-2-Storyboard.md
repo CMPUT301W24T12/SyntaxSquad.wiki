@@ -39,5 +39,7 @@ A link to our storyboard UI can be found [here.](https://www.figma.com/file/FwPF
 
 
 ***
+# Storyboard
 ![EventEase](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/1bb9c765-fda8-4f9b-a262-68e345fb1dd4)
+<img width="8743" alt="EventEase" src="https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/ac3f7e8f-cce2-4d47-9157-fdef91ba736f">
 
