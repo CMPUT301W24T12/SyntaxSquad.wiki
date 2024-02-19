@@ -4,7 +4,7 @@
 - [x] Ashlyn
 - [x] Barjot
 - [x] Jimmy
-- [] Sepehr
+- [x] Sepehr
 
 ## What we accomplished:
-*Divided work to all members of the team
+*Divided work to all members of the team for XML "share responsibilities".
