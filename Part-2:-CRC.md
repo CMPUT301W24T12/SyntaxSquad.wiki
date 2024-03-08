@@ -3,7 +3,6 @@
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Initializes and manages the ViewModel for the attendees and their respective details | Attendee |
-| Initializes and manages the ViewModel for the attendees and their respective details | AttendeeEventFragment |
 | Responsible for generating a RandomID for the Attendee  | AttendeeEventFragment|
 | Handles the creation and the replacement of the fragments | AttendeeEventFragment |
 
