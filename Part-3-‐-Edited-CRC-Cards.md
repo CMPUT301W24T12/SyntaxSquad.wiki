@@ -88,7 +88,7 @@
 | Display UI for the QR code fragment. | EventFragment |
 | Inflate the layout for the QR code fragment | Event |
 
-### DeviceInfoUtils
+### PhoneInfoUtils
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Retrieve device information such as ICCID, IMSI, and IMEI.
