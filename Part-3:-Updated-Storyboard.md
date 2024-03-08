@@ -1,8 +1,23 @@
 A link to our storyboard UI can be found [here](https://www.figma.com/file/FwPFB5PampIsPEnc3brZXn/EventEase?type=design&node-id=5%3A3349&mode=design&t=Wg49BhRHskayaCVw-1).
 
+***
+
+# Attendee
+![Section_1_6_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/eb6171be-8f46-4546-80f3-c35035b2f7b4)
+![Section_3_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/300013b3-5e9c-4b83-ad6e-0b226106460b)
+![Section_4_1_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/214da5a6-815d-4c42-838c-72937b8b48c5)
+![Section_10_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/e9bd8186-1eff-4fc9-98fb-fb592cc4c075)
+![Section_24_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/c555a527-a009-4496-8689-65c30e0f11b1)
+![Section_16_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/d9c275e3-5d19-4c80-b3d5-f8136a45109e)
+![Section_20_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/93325ba7-baac-41c3-a9c9-a67d55a51e83)
+![Section_29_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/57197150-5a23-4ed1-ac80-e19446868262)
+
+
 
 ***
 # Organizer
+![Section_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/aed863d8-417e-4bfd-ae80-275f599c69f7)
+![Section_2_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/1cacea8a-21ba-4ebc-a69d-ee22c2a5477e)
 ![Section_6_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/e0d76712-96f8-4a3d-afcb-bd8a39cfa569)
 ![Section_11_1_60_d](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/9ecc8c67-f6c4-49d4-9c8f-8d254fb9530a)
 ![Section_15_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/158529871/f072f98e-3a5a-43e7-bd19-ed3cd6aec4d3)
@@ -15,11 +30,15 @@ A link to our storyboard UI can be found [here](https://www.figma.com/file/FwPFB
 
 ***
 # Administrator
+![capture_1_2_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/a857ef22-131e-4b4a-a65a-64bdaa052c68)
 ![capture_3_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/7fb1ac97-899e-4c11-b604-53919f7b9e01)
 ![capture_4_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/076f892d-eefe-4525-9ffc-56ab5cbb6f57)
 ![capture_5_1_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/79b048d4-8475-4318-8bad-9aad3d8b8743)
 ![Section_6_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/d858c27c-1d92-434f-a2c7-af75fb47bac8)
 
+
+
+***
 ***
 ![Section 31](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/139416025/4cbed707-dbe6-4d82-8f64-8cb06100b4a1)
 
