@@ -4,7 +4,7 @@
 | ----------------- | ------------- |
 | Display UI for choosing the user role (organizer, admin, attendee). | Attendee |
 | Set up click listeners for role selection. | Administrator |
-| Start activites based on the rle chosen by the user | Administrator |
+| Start activites based on the rle chosen by the user | |
 
 
 # Attendee
