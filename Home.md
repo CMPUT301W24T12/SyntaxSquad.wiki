@@ -33,7 +33,6 @@ Part 3:
 * [Updated CRC Cards - CRC cards for user stories](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/Part-3-%E2%80%90-Edited-CRC-Cards)
 * [Updated Story Board - Story board for user stories](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/Part-3:-Updated-Storyboard)
 * [Updated Product Backlog - lists all user stories](https://github.com/orgs/CMPUT301W24T12/projects/1/views/1)
-* [Sprint Planning and Reviews - Meeting Details] *(https://github.com/orgs/CMPUT301W24T12/projects/1/views/1?pane=issue&itemId=53753474) (https://github.com/orgs/CMPUT301W24T12/projects/1/views/1?pane=issue&itemId=53758641)
-*[Object Oriented Design](https://lucid.app/lucidchart/b5c87d8d-c986-4f7d-891f-8eb36781c8ed/edit?viewport_loc=-178%2C1404%2C5335%2C2925%2C0_0&invitationId=inv_9e5455e1-a8c0-4fab-9420-352e9d0b1a87) 
+* [Object Oriented Design](https://lucid.app/lucidchart/b5c87d8d-c986-4f7d-891f-8eb36781c8ed/edit?viewport_loc=-178%2C1404%2C5335%2C2925%2C0_0&invitationId=inv_9e5455e1-a8c0-4fab-9420-352e9d0b1a87) 
 
 --------------------------------------------------
