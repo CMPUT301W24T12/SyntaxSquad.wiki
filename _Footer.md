@@ -1,1 +1,0 @@
-![304668387-7fb1ac97-899e-4c11-b604-53919f7b9e01](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/139416025/d3f399d3-9e2b-46ec-8f25-6b1a03500e29)
