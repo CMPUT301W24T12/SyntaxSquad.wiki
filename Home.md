@@ -30,6 +30,5 @@ Part 2:
 * [CRC Cards - CRC cards for user stories](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/SyntaxSquad)
 
 Part 3:
-* [Updated StoryBoard - diagram app layout](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/Part-3:-Updated-Storyboard)
 * [Updated CRC Cards - CRC cards for user stories](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/Part-3-%E2%80%90-Edited-CRC-Cards)
 -----------------------------------------------
