@@ -28,4 +28,8 @@ Part 2:
 * [Product Backlog - lists all user stories](https://github.com/orgs/CMPUT301W24T12/projects/1)
 * [Storyboard - diagram app layout]
 * [CRC Cards - CRC cards for user stories](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/SyntaxSquad)
+
+Part 3:
+* [CRC Cards - Edited CRC cards for user stories](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/SyntaxSquad)
+
 -----------------------------------------------
