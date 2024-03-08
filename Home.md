@@ -30,6 +30,5 @@ Part 2:
 * [CRC Cards - CRC cards for user stories](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/SyntaxSquad)
 
 Part 3:
-* [CRC Cards - Edited CRC cards for user stories](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/SyntaxSquad)
 
 -----------------------------------------------
