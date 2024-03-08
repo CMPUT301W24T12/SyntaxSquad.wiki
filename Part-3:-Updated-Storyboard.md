@@ -1,1 +1,1 @@
-A link to our storyboard UI can be found .
+A link to our storyboard UI can be found [here](https://www.figma.com/file/FwPFB5PampIsPEnc3brZXn/EventEase?type=design&node-id=5%3A3349&mode=design&t=Wg49BhRHskayaCVw-1).
