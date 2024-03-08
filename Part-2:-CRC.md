@@ -1,13 +1,11 @@
 # Attendee
-### AttendeeActivity
+### AttendeeStartActivity
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Displays the Event page image and description | AttendeeEditActivity|
-| Displays the user which page they are on. Either Profile or event page. | Attendee|
-| Displays a button to edit ones profile profile picture | AttendeeStorageController|
-| Displays a button to edit ones profile profile contact information||
-| Displays the QR Scanner page in order to check into event ||
-| Displays Toggle for Geolocation in order to check into event ||
+| Initializes and manages the ViewModel for the attendees and their respective details | Attendee |
+| Initializes and manages the ViewModel for the attendees and their respective details | AttendeeEventFragment |
+| Responsible for generating a RandomID for the Attendee  | AttendeeEventFragment|
+| Handles the creation and the replacement of the fragments | AttendeeEventFragment |
 
 ### AttendeeEditActivity
 | Responsibilities  | Collaborators |
