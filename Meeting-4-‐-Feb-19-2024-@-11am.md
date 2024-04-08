@@ -7,5 +7,5 @@
 - [x] Sepehr
 
 ## What we accomplished:
-Practice Scrum
-Address Bugs
+* Practice Scrum
+* Address Bugs
