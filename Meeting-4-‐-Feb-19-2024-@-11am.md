@@ -7,4 +7,5 @@
 - [x] Sepehr
 
 ## What we accomplished:
-*Divided work to all members of the team for XML "share responsibilities".
+Practice Scrum
+Address Bugs
