@@ -4,9 +4,8 @@ A link to our storyboard UI can be found [here](https://www.figma.com/file/FwPFB
 
 # Attendee
 ![new1](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/a8d32699-e2db-4193-aeaa-b3c19c7e7854)
-
 ![Section_1_6_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/eb6171be-8f46-4546-80f3-c35035b2f7b4)
-![Frame_9_2_80](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/0743f05c-729b-45e9-8c04-474b6c19488e)
+![new1](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/a8d32699-e2db-4193-aeaa-b3c19c7e7854)
 ![Section_4_1_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/214da5a6-815d-4c42-838c-72937b8b48c5)
 ![311379628-bc9bc90a-921b-4c61-855f-981ff44fc325_68](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/139416025/89165ca2-f316-4165-9bfe-98d86d68d128)
 ![Section_24_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/c555a527-a009-4496-8689-65c30e0f11b1)
