@@ -5,15 +5,15 @@ A link to our storyboard UI can be found [here](https://www.figma.com/file/FwPFB
 ***
 
 # Attendee
+![image](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/f459f9d9-616d-463f-b96a-64dba1d0bd8a)
+![image](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/b69fbdce-c177-401c-82d2-54d2331c30df)
+![image](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/143925b7-4184-40ed-b7af-f5e97c875a50)
+![image](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/8065de16-0f64-441b-91fa-15b67b5b98ad)
+![image](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/818c264a-8329-4467-bef3-69709d791c20)
+![image](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/f3f0e1b3-cb59-41b6-9c56-bedb2c856c4c)
+![image](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/2951333d-ab7e-4d66-9e8f-0c7efaf25b60)
 
-![Section_1_6_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/eb6171be-8f46-4546-80f3-c35035b2f7b4)
-![Frame_9_2_80](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/108839859/0743f05c-729b-45e9-8c04-474b6c19488e)
-![Section_4_1_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/214da5a6-815d-4c42-838c-72937b8b48c5)
-![311379628-bc9bc90a-921b-4c61-855f-981ff44fc325_68](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/139416025/89165ca2-f316-4165-9bfe-98d86d68d128)
-![Section_24_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/c555a527-a009-4496-8689-65c30e0f11b1)
-![Section_16_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/d9c275e3-5d19-4c80-b3d5-f8136a45109e)
-![Section_20_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/93325ba7-baac-41c3-a9c9-a67d55a51e83)
-![Section_29_60](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/112649852/57197150-5a23-4ed1-ac80-e19446868262)
+
 
 
 
