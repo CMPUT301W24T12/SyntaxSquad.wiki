@@ -194,7 +194,7 @@ CRC Cards for Final Project
 
 # Administrator
 
-### AppEventAdapter
+### AppData 
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 |Store information related to events in the application.|AppEventAdapter|
@@ -202,6 +202,15 @@ CRC Cards for Final Project
 |Allow retrieval of the event data|EditProfileActivity|
 ||EventEditorActivityAdminAttendeeView|
 ||AdminAttendeeListArrayAdapter|
+
+### AppEventAdapter
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+|Update adapters data||      
+|Takes assistance from AppData to access information||         
+|Create and populate views for the ListView  by displaying event info||
+|Allow navigation to allow access individual event details||
+
 
 ### AppEventActivity
 | Responsibilities  | Collaborators |
