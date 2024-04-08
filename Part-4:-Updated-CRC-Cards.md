@@ -1,81 +1,81 @@
 CRC Cards for Final Project
 
-# RoleChooseActivity
+# App
+### RoleChooseActivity
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Display UI for choosing the user role (organizer, admin, attendee). | Attendee |
 | Set up click listeners for role selection. | Administrator |
-| Start activities based on the role chosen by the user |EventFragment|
-||Event|
+| Start activites based on the role chosen by the user | EventListFragment |
+| Get necessary permissions from user | Event |
+| Give Organizer information to EventListFragment |
+
+### MyFirebaseMessagingService
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Handle receiving notifications | OrganizerNotificationFragment |
+| Give notification information to NotificationMaker | NotificationMaker | 
+| Retrieve notification information from OrganizerNotificationFragment |
+
+### NotificationMaker
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Handle creating notifications | MyFirebaseMessagingService |
+| Handle creating channels for notifications | 
+| Retrieve notification information from MyFirebaseMessagingService |
+| Handle displaying notification |
 
 # Attendee
 ### AttendeeStartActivity
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Set up bottom navigation for switching between fragments | FragmentManager |
-| Generate a unique attendee ID when the activity starts | AttendeeProfileFragment |
-| Save and load attendee information to and from a file | AttendeeQRFragment |
-| Replace fragments based on user navigation | AttendeeEventFragment|
+| Display the main UI for attendees | Attendee |
+| Initializes and manages the ViewModel for the attendees and their respective details | AttendeeEventFragment |
+| Responsible for generating a RandomID for the Attendee  | AttendeeItemViewModel |
+| Handles the creation and the replacement of the fragments | AttendeeEventFragment |
 
 ### AttendeeEventFragment 
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Display UI for an event fragment for attendees | AttendeeAppData |
-| Fetch event data from Firebase and populate the list | FirebaseStorage |
-| Handle navigation to other activities upon user interaction | FirebaseFirestore|
+| Display UI for an event fragment for attendees | Attendee |
+| Inflate the layout for the event fragment | AttendeeItemViewModel |
+| Handle different scenarios based on the event ID | AttendeeEditActivity |
 
 ### AttendeeItemViewModel
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Store and manage the event ID for attendees using a ViewModel | AttendeeEditActivity|
-| Provide getter and setter methods for accessing and modifying attendee information | AttendeeStartActivity |
-| | QRFragment |
-| | ProfileFragment |
-| | AttendeeProfileFragment |
+| Provide methods to set and retrieve the event ID | AttendeeStartActivity |
 
 ### AttendeeProfileFragment 
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Display UI for the attendee profile fragment | RoleChooseActivity |
-| Handle user interactions for editing and saving attendee information. | FirebaseFirestore |
-| Handle image selection and deletion for the attendee profile | FirebaseStorage |
-| Manage the event and organizer IDs (event, organizer) | MediaStore |
-| Set and retrieve items in the ViewModel based on UI interactions. | Picasso|
-| Handle location updates and permission requests | LocationManager |
+| Display UI for the attendee profile fragment | AttendeeEditActivity |
+| Handle user interactions for editing and saving attendee information. | AttendeeActivity |
+| Manage the event and organizer IDs (event, organizer) | AttendeeActivity |
+| Manage the event and organizer IDs (event, organizer) | AttendeeItemViewModel|
+| Set and retrieve items in the ViewModel based on UI interactions. | AttendeeEventFragment|
 
 ### AttendeeQRFragment 
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Display UI for the QR code scanning fragment for attendees | AttendeeItemViewModel |
+| Display UI for the QR code scanning fragment for attendees | Attendee|
 | Initiate the QR code scanning process | AttendeeEventFragment|
-| Handle the result of the QR code scanning process | IntentIntegrator |
+| Handle the result of the QR code scanning process | AttendeeItemViewModel |
 | Set the event and organizer in the AttendeeItemViewModel (sendDataToModel) | AttendeeProfileFragment |
-| Check in the attendee for the event based on Firebase data | AttendeeStartActivity |
+| Set up and configure the start QR scanner button (btnScanQR) | AttendeeStartActivity |
 
 
-### AttendeeAppData
+### Attendee
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Manage lists of organizers, event names, event info, event IDs, max attendees, and entries attendees | | 
-| Provide getter and setter methods for each list | |
-| Provide methods to delete organizers, event names, event info, event IDs, and participant counts at specific indexes | |
+| Represent an attendee with attributes like name, phone, email, and event ID. | AttendeeEventFragment | 
+| Keeps Attendee Profile picture | AttendeeQRFragment |
+| Keeps event ids | AttendeeItemViewModel |
+| Keeps attendee id | AttendeeStartActivity |
+| Provide getter methods to retrieve attendee information | AttendeeProfileFragment |
+| Provides methods to access and modify the attendee's information |
 
-
-### AttendeeEventAdapter 
-| Responsibilities  | Collaborators |
-| ----------------- | ------------- |
-| Adapt event data to be displayed in a ListView for the AttendeeEventFragment | AttendeeAppData | 
-| Handle button clicks for viewing event details | FirebaseStorage |
-| Check if the attendee has entered the event | FirebaseFirestore |
-| Update UI based on attendee's entry status | |
-
-
-### AttendeeAppData
-| Responsibilities  | Collaborators |
-| ----------------- | ------------- |
-| Display detailed information about a specific event for an attendee | AttendeeAppData | 
-| Allow attendees to toggle their attendance status for the event | FirebaseStorage |
-| Update UI based on attendee's attendance status | Event |
 ------------------------------------------------------------------
 # Organizer
 ### Event
@@ -95,10 +95,62 @@ CRC Cards for Final Project
 ### EventListFragment
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Display a list of events. | EventFragment |
+| Get the list of events from a organizer | EventListArrayAdapter |
 | Retrieve event data from Firestore and display details | Event |
-| Handle user interactions, such as viewing attendees | QRFragment |
+| Handle user interactions, such as creating new events | QRFragment |
+| Give event and organizer info to OrganizerSignUpFragment | OrganizerSignUpFragment |
 
+### EventListArrayAdapter
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Display the list of events from a organizer | EventListFragment |
+| Retrieve event data from EventListFragment and display details | OrganizerEventFrame |
+| Handle user interactions, such as viewing attendees and event details | OrganizerSignUpFragment |
+| Display the number of attendees signed up to Event |
+| Give event and organizer info to OrganizerEventFrame and OrganizerSignUpFragment |
+
+### OrganizerSignUpFragment
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Get the list of attendees signed-up to an event | EventListArrayAdapter |
+| Retrieve data from EventListArrayAdapter | OrganizerAttendeeListFragment |
+| Retrieve data from Firebase to get Attendee info | OrganizerAttendeeListArrayAdapter |
+| Give event and organizer info to OrganizerAttendeeListFragment and OrganizerAttendeeListArrayAdapter | OrganizerAttendeeProfileFragment |
+| Give event, organizer and attendee info to OrganizerAttendeeProfileFragment |
+
+
+### OrganizerAttendeeListFragment
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Get the list of attendees checked-in to an event | EventListArrayAdapter |
+| Retrieve data from EventListArrayAdapter | OrganizerSignUpFragment |
+| Retrieve data from Firebase to get Attendee info | OrganizerAttendeeListArrayAdapter|
+| Give event and organizer info to OrganizerAttendeeListArrayAdapter | OrganizerAttendeeProfileFragment |
+| Handle user interactions and activities, such as sending notifications and setting milestones | OrganizerAttendeeProfileFragment |
+| Give event, organizer and attendee info to OrganizerAttendeeProfileFragment |
+
+### OrganizerAttendeeListArrayAdapter
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Display the list of attendees checked-in/signed-up to an event | OrganizerAttendeeListFragment |
+| Retrieve data from OrganizerAttendeeListFragment/OrganizerSignUpFragment | OrganizerSignUpFragment |
+| Retrieve data from Firebase to get Attendee info |
+| Display attendee profile pictures | 
+
+### OrganizerAttendeeProfileFragment
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Display attendee profile with their info | OrganizerAttendeeListFragment |
+| Retrieve data from OrganizerAttendeeListFragment/OrganizerSignUpFragment | OrganizerSignUpFragment |
+| Retrieve data from Firebase to get Attendee info |
+| Display attendee profile pictures | 
+| Display and handle the number of times an Attendee checked-in |
+
+### OrganizerNotificationFragment
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Handle sending notification | OrganizerAttendeeListFragment |
+| Retrieve message from user to send | MyFirebaseMessagingService |
 
 ### QRFragment
 | Responsibilities  | Collaborators |
@@ -165,3 +217,4 @@ CRC Cards for Final Project
 | Keeps the information of the organizers | Events |
 | Keeps the profile picture of the user | AdminAttendeeView |
 | Keeps the image data of the user | AdminEventView |
+
