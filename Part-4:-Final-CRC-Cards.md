@@ -301,7 +301,7 @@ CRC Cards for Final Project
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Retrieve device information such as ICCID, IMSI, and IMEI. | AdminAttendeeView |
-| Generate unique identifiers for the device's SIM card and the device itself | RoleChooseActivity} 
+| Generate unique identifiers for the device's SIM card and the device itself | RoleChooseActivity |
 | Handle permission checks for accessing device information | AdminArrayAdapter |
 
 ### MockActivity
