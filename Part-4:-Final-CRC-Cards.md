@@ -5,7 +5,7 @@ CRC Cards for Final Project
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Display UI for choosing the user role (organizer, admin, attendee). | Attendee |
-| Set up click listeners for role selection. | Administrator |
+| Set up click listeners for role selection. | EventListFragment |
 | Start activities based on the role chosen by the user | EventListFragment |
 | Get necessary permissions from the user | Event |
 | Give Organizer information to EventListFragment |
@@ -243,7 +243,7 @@ CRC Cards for Final Project
 ### EditProfileActivity  
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Display details of events for administration | AdminAttendeeViw |
+| Display details of events for administration | AdminAttendeeView |
 | Generate unique identifiers for the device | Attendee |
 | Load profile picture from Firebase Storage | AdminArrayAdapter  |
 | Allow editing of images |  |
