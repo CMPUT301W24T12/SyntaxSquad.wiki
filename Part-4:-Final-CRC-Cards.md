@@ -228,47 +228,38 @@ CRC Cards for Final Project
 ### DO FROM HERE
 
 
-### AdminArrayAdapter  
-| Responsibilities  | Collaborators |
-| ----------------- | ------------- |
-| Display the list of events and the description | AdminEventView |
-| Inflate the layout for each item in the ListView | Administrator |
-| Set the event name in the TextView of each item | Event |
 
 ### AdminAttendeeListArrayAdapter 
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Collaborates with the AdminAttendeeView activity to present and manage the display of attendee data | AdminAttendeeView |
 | Initialize and manage interactions with the Firebase Firestore database (appDb) | Attendee |
+| Handle click events on attendee names to open the edit profile activity | AppEventActivity |
 
 ### AdminAttendeeView 
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Set up the layout and UI elements to display the list of attendees attending a particular event. | Attendee |
-| Enables interactions with attendee data based on administrator needs. | AdminAttendeeListArrayAdapter |
+| Handle Firebase Firestore queries to retrieve attendee information| Attendee |
+| Initialize views and set up event listeners in the activity lifecycle methods | AdminAttendeeListArrayAdapter |
+| Manage data flow between the activity and adapter for attendee list display | AppEventActivity |
 
 
-### AdminEventView  
+### EditProfileActivity  
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Display details of events for administration | Administrator |
-| Generate unique identifiers for the device. | Event |
-| Allow editing of images | AdminArrayAdapter |
-| Allow deletion of images | AdminAttendeeView |
+| Display details of events for administration | AdminAttendeeViw |
+| Generate unique identifiers for the device | Attendee |
+| Load profile picture from Firebase Storage | AdminArrayAdapter  |
+| Allow editing of images |  |
+| Allow deletion of images |  |
+| Allow browsing of images |  |
+| Handle Firebase Firestore queries to retrieve attendee information | |
 
-
-### DeviceInfoUtils
+### MockActivity
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Retrieve device information such as ICCID, IMSI, and IMEI.
-| Attendee |
-| Generate unique identifiers for the device |  |
+| Serve as a base class for activities that use the support library action bar features | AdminAttendeeListArrayAdapterTest |
 
-### EditProfile
-| Responsibilities  | Collaborators |
-| ----------------- | ------------- |
-| Display UI for editing user profile details | AdministratorController |
-| Adds the profile to the Firebase Firestore database | AdministrationDBCollector|
 
 ### Administrator
 | Responsibilities  | Collaborators |
