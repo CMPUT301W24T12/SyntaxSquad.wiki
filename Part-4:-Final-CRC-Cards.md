@@ -225,10 +225,6 @@ CRC Cards for Final Project
 |Display individual event’s information |AppData|                     
 |Communicate with Firestore for fetching and manipulation of event details |AppEventAdapter|   
 
-### DO FROM HERE
-
-
-
 ### AdminAttendeeListArrayAdapter 
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
@@ -260,12 +256,4 @@ CRC Cards for Final Project
 | ----------------- | ------------- |
 | Serve as a base class for activities that use the support library action bar features | AdminAttendeeListArrayAdapterTest |
 
-
-### Administrator
-| Responsibilities  | Collaborators |
-| ----------------- | ------------- |
-| Keeps the event data and the description | EditProfile |
-| Keeps the information of the organizers | Events |
-| Keeps the profile picture of the user | AdminAttendeeView |
-| Keeps the image data of the user | AdminEventView |
 
