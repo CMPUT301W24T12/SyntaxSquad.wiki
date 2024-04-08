@@ -48,4 +48,4 @@ A link to our storyboard UI can be found [here](https://www.figma.com/file/FwPFB
 
 ***
 ***
-![Complete_Story_Board](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/c47404dd-3f00-4056-b621-8d5cc36ecd70)
+![image](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/122074439/6bf944bc-7178-4534-aa08-7ec12cec156c)
