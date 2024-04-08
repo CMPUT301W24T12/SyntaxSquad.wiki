@@ -1,2 +1,3 @@
 ![EventEase - Page 1](https://github.com/CMPUT301W24T12/SyntaxSquad/assets/139416025/4b3dc2ff-5048-40dd-b959-e87604198d91)
 [EventEase UML Sequence PDF.pdf](https://github.com/CMPUT301W24T12/SyntaxSquad/files/14910228/EventEase.UML.Sequence.PDF.pdf)
+[Lucid Chart] (https://lucid.app/lucidspark/33ca8ff3-f1a7-40f4-a77c-429dc441dbb0/edit?viewport_loc=-5706%2C-3155%2C14269%2C7666%2C0_0&invitationId=inv_29d60e9a-40dc-4b12-9960-4fd13bd78864)
