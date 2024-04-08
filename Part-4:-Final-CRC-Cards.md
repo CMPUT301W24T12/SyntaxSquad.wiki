@@ -208,8 +208,8 @@ CRC Cards for Final Project
 | ----------------- | ------------- |
 |Update adapters data||      
 |Takes assistance from AppData to access information||         
-|Create and populate views for the ListView  by displaying event info||
-|Allow navigation to allow access individual event details||
+|Create and populate views for the ListView  by displaying event info|AppData |
+|Allow navigation to allow access individual event details|EventEditorActivity|
 
 
 ### AppEventActivity
@@ -222,8 +222,8 @@ CRC Cards for Final Project
 ### EventEditorActivity
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- | 
-|Display individual event’s information ||                     
-|Communicate with Firestore for fetching and manipulation of event details ||   
+|Display individual event’s information |AppData|                     
+|Communicate with Firestore for fetching and manipulation of event details |AppEventAdapter|   
 
 ### DO FROM HERE
 
