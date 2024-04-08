@@ -25,6 +25,8 @@ CRC Cards for Final Project
 | Retrieve notification information from MyFirebaseMessagingService |
 | Handle displaying notification |
 
+------------------------------------------------------------------
+
 # Attendee
 ### AttendeeStartActivity
 | Responsibilities  | Collaborators |
@@ -77,6 +79,7 @@ CRC Cards for Final Project
 | Provides methods to access and modify the attendee's information |
 
 ------------------------------------------------------------------
+
 # Organizer
 ### Event
 | Responsibilities  | Collaborators |
