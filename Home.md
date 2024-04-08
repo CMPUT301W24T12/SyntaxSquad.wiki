@@ -45,7 +45,7 @@ Part 3:
 
 Part 4:
 * [Updated CRC Cards - CRC cards for user stories](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/Part-4:-Final-CRC-Cards)
-* [Updated Story Board - Story board for user stories]
+* [Updated Story Board - Story board for user stories](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/Part-4:-Final-Storyboard)
 * [Updated Product Backlog - lists all user stories](https://github.com/orgs/CMPUT301W24T12/projects/1/views/1)
 * [Object Oriented Design](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/UML-Class-Diagram) 
 --------------------------------------------------
