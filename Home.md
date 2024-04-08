@@ -18,7 +18,7 @@ We are creating a QR app that can be scanned at events to check in.
 * [Meeting 2](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/Meeting-2-%E2%80%90-Feb-12-2024)
 * [Meeting 3](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/Meeting-3-%E2%80%90-Feb-13-2024-@)
 * [Meeting 4](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/12-March-2024)
-* [Meeting 5]
+* [Meeting 5](https://github.com/CMPUT301W24T12/SyntaxSquad/wiki/Meeting-5-%E2%80%90-March-18-2024)
 * [Meeting 6]
 * [Meeting 7]
 * [Meeting 8]
