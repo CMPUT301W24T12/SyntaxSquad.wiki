@@ -110,7 +110,7 @@ CRC Cards for Final Project
 | Retrieve event data from Firestore | Organizer |
 | Generate and store QR code for the event. | EventFragment |
 
-### EventFragment
+### AddEventFragment
 
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
@@ -177,17 +177,49 @@ CRC Cards for Final Project
 | Handle sending notification | OrganizerAttendeeListFragment |
 | Retrieve message from the user to send | MyFirebaseMessagingService |
 
-### QRFragment
+### OrganizerQRCodeMaker
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Display UI for the QR code fragment. | EventFragment |
-| Inflate the layout for the QR code fragment | Event |
+| Generate QR codes as bitmaps | Event |
+| Set the content of the QR code | EventFragment |
+| Handle encoding content into a QR code | EventListArrayAdapterReuseQRCode |
+| Handle errors that may occur during QR code generation | |
+| Inflate the layout for the QR code fragment | |
+
+### OrganizerWarningDialog
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Display a dialog fragment for organizers to choose between using an existing QR code or generating a new one | Event |
+| Handle button clicks for selecting an existing QR code or generating a new one | EventFragment |
+| Initiate the intent to reuse an existing QR code | OrganizerQRCodeMaker |
+| Ensure that the dialog is not cancelable by touching outside | |
+| Inflate the layout for the QR code fragment | |
+
+### ReuseQRCodeFragment
+
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Display a fragment containing a list of events that an organizer can choose from to reuse a QR code | ReuseQRCodeFragment |
+| Retrieve the list of events associated with the organizer from Firestore | OrganizerQRCodeMaker |
+| Handle the case when there is no data available to display | OrganizerWarningDialog |
+| Ensure that the dialog is not cancelable by touching outside | |
+| Inflate the layout for the QR code fragment | |
+
+### EventListArrayAdapterReuseQRCode
+
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Display event names and descriptions | Event |
+| Prompt the user with a warning dialog before proceeding with reusing a QR code | OrganizerWarningDialog |
+| Handle the case when there is no data available to display | OrganizerQRCodeMaker |
+| Helps inthe QR code for a specific event | OrganizerWarningDialog |
+
+
 
 ### PhoneInfoUtils
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
-| Retrieve device information such as ICCID, IMSI, and IMEI.
-| Attendee |
+| Retrieve device information such as ICCID, IMSI, and IMEI | Attendee |
 | Generate unique identifiers for the device |  |
 
 -----------------------------------------------------------------
