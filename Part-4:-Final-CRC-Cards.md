@@ -193,6 +193,32 @@ CRC Cards for Final Project
 -----------------------------------------------------------------
 
 # Administrator
+
+### AppEventAdapter
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+|Store information related to events in the application.|AppEventAdapter|
+|Allows manipulation of event data|AppEventActivity|
+|Allow retrieval of the event data|EditProfileActivity|
+||EventEditorActivityAdminAttendeeView|
+||AdminAttendeeListArrayAdapter|
+
+### AppEventActivity
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |                                                       
+|Initialize UI elements, set listeners for buttons|AppData |            
+|Using AppEventAdapter, displays a list of events for the administrator|AppEventAdapter|               
+
+
+### EventEditorActivity
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- | 
+|Display individual event’s information ||                     
+|Communicate with Firestore for fetching and manipulation of event details ||   
+
+### DO FROM HERE
+
+
 ### AdminArrayAdapter  
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
