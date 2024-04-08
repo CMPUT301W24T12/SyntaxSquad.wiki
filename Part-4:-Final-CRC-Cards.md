@@ -171,6 +171,16 @@ CRC Cards for Final Project
 | Display attendee profile pictures | 
 | Display and handle the number of times an Attendee checked in |
 
+### OrganizerEventFrame
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Display information about an event to the organizer | Event |
+| Allow the organizer to view and edit event details such as title, description, body, and location | OrganizerQRCodeMaker |
+| Provide functionality for the organizer to select and change the event image | ReuseQRCodeFragment|
+| Generate and display a QR code for event check-in | EventListFragment |
+| Allow the organizer to share the event QR code with other apps |
+| Retrieve event data from Firestore database and update changes back to the database | |
+
 ### OrganizerNotificationFragment
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
@@ -216,7 +226,7 @@ CRC Cards for Final Project
 
 
 
-### PhoneInfoUtils
+### PhoneInfoUtil
 | Responsibilities  | Collaborators |
 | ----------------- | ------------- |
 | Retrieve device information such as ICCID, IMSI, and IMEI | Attendee |
@@ -250,6 +260,10 @@ CRC Cards for Final Project
 |Initialize UI elements, set listeners for buttons|AppData |            
 |Using AppEventAdapter, displays a list of events for the administrator|AppEventAdapter|               
 
+### EventProfile
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |                                                       
+| Display the profile of an event | Event|            
 
 ### EventEditorActivity
 | Responsibilities  | Collaborators |
@@ -282,6 +296,13 @@ CRC Cards for Final Project
 | Allow deletion of images |  |
 | Allow browsing of images |  |
 | Handle Firebase Firestore queries to retrieve attendee information | |
+
+### DeviceInfoUtils  
+| Responsibilities  | Collaborators |
+| ----------------- | ------------- |
+| Retrieve device information such as ICCID, IMSI, and IMEI. | AdminAttendeeView |
+| Generate unique identifiers for the device's SIM card and the device itself | RoleChooseActivity} 
+| Handle permission checks for accessing device information | AdminArrayAdapter |
 
 ### MockActivity
 | Responsibilities  | Collaborators |
