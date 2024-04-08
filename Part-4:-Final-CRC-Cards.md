@@ -8,7 +8,7 @@ CRC Cards for Final Project
 | Set up click listeners for role selection. | EventListFragment |
 | Start activities based on the role chosen by the user | EventListFragment |
 | Get necessary permissions from the user | Event |
-| Give Organizer information to EventListFragment |
+| Give Organizer information to EventListFragment | AppEventActivity |
 
 ### MyFirebaseMessagingService
 | Responsibilities  | Collaborators |
